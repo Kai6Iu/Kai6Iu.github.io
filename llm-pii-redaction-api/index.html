@@ -104,7 +104,7 @@ print(json.loads(urllib.request.urlopen(req).read()))</pre>
 console.log(await res.json());</pre>
         </div>
         <script>
-          const DEMO = "https://kai6iu-api-hub4.pages.dev/api/pii/v1/redact?text=Contact%20alice@acme.com";
+          const DEMO = "https://kai6iu-api-hub4.pages.dev/api/textguard/v1/redact?text=Contact%20alice@acme.com";
           document.getElementById("runBtn").onclick = async () => {
             const out = document.getElementById("out");
             out.textContent = "Fetching live JSON from Cloudflare Edge...";
