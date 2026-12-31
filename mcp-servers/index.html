@@ -3,14 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>3 Live Remote Streamable HTTP MCP Servers &amp; 26-Tool Local MCP for Claude &amp; Cursor</title>
-<meta name="description" content="Connect Claude Desktop, Cursor, Windsurf, Cline, or OpenAI Agents to 26 live B2B, finance, SEC EDGAR, weather, email, SEO &amp; tariff tools via Streamable HTTP or local STDIO MCP.">
+<title>8 Official Remote Streamable HTTP MCP Servers — Free Trial + X-RapidAPI-Key PRO</title>
+<meta name="description" content="Connect Claude Desktop, Cursor, Windsurf, VS Code, or OpenAI Agents to 8 official Model Context Protocol Registry active remote MCP servers covering 25+ live B2B, finance, SEC EDGAR, SEO, security, weather &amp; tariff tools.">
 <link rel="canonical" href="https://kai6iu.github.io/mcp-servers/">
-<meta property="og:title" content="3 Live Remote Streamable HTTP MCP Servers &amp; 26-Tool Local MCP for Claude &amp; Cursor">
-<meta property="og:description" content="Connect Claude Desktop, Cursor, Windsurf, Cline, or OpenAI Agents to 26 live B2B, finance, SEC EDGAR, weather, email, SEO &amp; tariff tools via Streamable HTTP or local STDIO MCP.">
+<meta property="og:title" content="8 Official Remote Streamable HTTP MCP Servers — Kai6Iu">
+<meta property="og:description" content="8 active official MCP Registry servers with 8 free live trial calls/day per IP and unlimited production access via X-RapidAPI-Key ($2.99-$4.99/mo).">
 <meta property="og:url" content="https://kai6iu.github.io/mcp-servers/">
 <meta property="og:type" content="website">
-<meta name="twitter:card" content="summary">
 <style>
 :root{--bg:#090d16;--panel:#111827;--panel2:#0f172a;--border:#1e293b;--ink:#f8fafc;--muted:#94a3b8;--accent:#2dd4bf;--accent2:#38bdf8;--good:#4ade80;}
 *{box-sizing:border-box}
@@ -18,100 +17,134 @@ body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-ser
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .nav{border-bottom:1px solid var(--border);background:rgba(9,13,22,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
 .nav-in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.brand{font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:-.02em}
-.nav-links{display:flex;flex-wrap:wrap;gap:14px;font-size:.88rem;color:var(--muted)}
-.nav-links a{color:var(--muted)}.nav-links a:hover{color:var(--ink)}
-.wrap{max-width:1160px;margin:0 auto;padding:34px 20px 72px}
-.pill{display:inline-block;padding:4px 11px;border-radius:999px;font:600 12px system-ui,sans-serif;background:rgba(45,212,191,.13);color:#5eead4;margin:0 8px 8px 0;border:1px solid rgba(45,212,191,.28)}
-h1{font-size:clamp(1.75rem,3.3vw,2.55rem);line-height:1.18;margin:10px 0 12px;letter-spacing:-.025em}
-h2{font-size:1.35rem;margin:30px 0 12px;letter-spacing:-.015em}
-.sub{color:var(--muted);max-width:820px;font-size:1.02rem;margin:0 0 22px}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 26px}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;font:600 .9rem system-ui,sans-serif;cursor:pointer;border:1px solid var(--border);text-decoration:none}
-.btn-primary{background:var(--accent);color:#042f2e;border-color:var(--accent)}.btn-primary:hover{opacity:.92;text-decoration:none}
-.btn-ghost{background:var(--panel);color:var(--ink)}.btn-ghost:hover{border-color:var(--accent);text-decoration:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.brand{font-weight:800;font-size:1.05rem;color:var(--ink)}
+.nav-links{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+.wrap{max-width:1160px;margin:0 auto;padding:36px 20px 64px}
+.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:rgba(45,212,191,.14);color:var(--accent);font-size:.8rem;font-weight:700;margin-right:8px}
+h1{font-size:2.1rem;line-height:1.2;margin:14px 0 10px}
+.lead{color:var(--muted);max-width:780px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-bottom:32px}
 .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
-.card h3{margin:0;font-size:1.05rem;line-height:1.35}
-.meta-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.82rem}
-.price{background:rgba(74,222,128,.14);color:var(--good);padding:2px 9px;border-radius:999px;font-weight:700}
-.muted{color:var(--muted);font-size:.9rem;margin:0}
-code{background:#020617;color:#99f6e4;padding:2px 6px;border-radius:5px;font-size:.83rem;word-break:break-all}
-pre{margin:0;background:#020617;border:1px solid var(--border);border-radius:12px;padding:14px;font-size:12.5px;overflow:auto;max-height:360px;color:#e2e8f0;line-height:1.45}
-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden;font-size:.9rem}
-th,td{padding:11px 13px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
-th{background:var(--panel2);color:#cbd5e1;font-weight:600}
-.search{width:100%;max-width:440px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--ink);font-size:.95rem;margin-bottom:18px}
-.box{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px;margin:18px 0}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-.tab{padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:#020617;color:var(--muted);cursor:pointer;font:600 12.5px system-ui,sans-serif}
-.tab.active{background:var(--accent);color:#042f2e;border-color:var(--accent)}
-footer{border-top:1px solid var(--border);margin-top:48px;padding-top:22px;color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.card-h{display:flex;gap:12px;align-items:center}
+.card-h img{border-radius:10px;border:1px solid var(--border)}
+.card-h .t{font-weight:700;font-size:.95rem;word-break:break-all}
+.card-h .m{font-size:.82rem;color:var(--good)}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.ep{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:.82rem;word-break:break-all;color:#bae6fd}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.btn,.btn2{display:inline-block;padding:6px 12px;border-radius:8px;font-size:.85rem;font-weight:700}
+.btn{background:var(--good);color:#052e16}.btn2{border:1px solid var(--border);color:var(--ink)}
+pre{background:var(--panel2);border:1px solid var(--border);border-radius:12px;padding:16px;overflow:auto;font-size:.86rem}
+footer{border-top:1px solid var(--border);padding:20px;text-align:center;color:var(--muted);font-size:.85rem}
 </style>
-
 </head>
 <body>
-<header class="nav"><div class="nav-in">
-  <a class="brand" href="https://kai6iu.github.io/">Kai6Iu Edge API &amp; MCP Hub</a>
-  <nav class="nav-links">
-    <a href="https://kai6iu.github.io/">All 20 APIs</a>
-    <a href="https://kai6iu.github.io/pricing-comparison/">Pricing vs Enterprise</a>
-    <a href="https://kai6iu.github.io/mcp-servers/">Remote MCP</a>
-    <a href="https://kai6iu-dev-tools.pages.dev/" target="_blank">20 Live Web Tools ↗</a>
-    <a href="https://kai6iu-api-guides.pages.dev/" target="_blank">8-Lang Guides ↗</a>
-    <a href="https://apify.com/lucid_ebbtide" target="_blank">Apify Store ↗</a>
-    <a href="https://github.com/Kai6Iu" target="_blank">GitHub ↗</a>
-  </nav>
-</div></header>
+<nav class="nav"><div class="nav-in"><a class="brand" href="/">Kai6Iu Edge APIs &amp; MCP</a><div class="nav-links"><a href="/">All 20 APIs</a><a href="/mcp-servers/">8 MCP Servers</a><a href="/dify-tools/">Dify Tools</a><a href="/gpt-actions/">GPT Actions</a><a href="/pricing-comparison/">Pricing</a></div></div></nav>
 <main class="wrap">
+<span class="pill">Official MCP Registry: 8/8 Active</span><span class="pill">8 Free Live Calls/Day</span><span class="pill">Unlimited via X-RapidAPI-Key</span>
+<h1>8 Live Remote Streamable HTTP MCP Servers</h1>
+<p class="lead">Verified on <code>registry.modelcontextprotocol.io</code> with 512&times;512 icons. Zero install needed: test instantly with <strong>8 free live calls per IP per UTC day</strong>, then add your <code>X-RapidAPI-Key</code> header from any RapidAPI plan (<strong>$2.99&ndash;$4.99/mo</strong>) for unlimited metered production traffic in Claude Desktop, Cursor, Windsurf, VS Code, or Cline.</p>
+<div class="grid">
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/06_markdown.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/url-to-markdown-rag-mcp</div><div class="m">3 tools · 8 free/day + X-RapidAPI-Key</div></div></div>
+  <p>URL→Markdown RAG, Tech Stack/llms.txt, On-page SEO & GPTBot audit</p>
+  <code class="ep">https://kai6iu-mcp-markdown-seo.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api" target="_blank" rel="noopener">PRO $2.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/url-to-markdown-rag-mcp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn2" href="https://kai6iu-mcp-markdown-seo.pages.dev/.well-known/mcp/server-card.json" target="_blank" rel="noopener">server-card</a>
+  </div>
+</div>
 
-      <div><span class="pill">Model Context Protocol (MCP 2025-03-26)</span><span class="pill">Streamable HTTP + STDIO</span></div>
-      <h1>Live Remote &amp; Local MCP Servers for AI Agents</h1>
-      <p class="sub">Give Claude Desktop, Cursor, Windsurf, Cline, or custom OpenAI/Anthropic agents instant access to live SEC EDGAR XBRL financials, ECB FX, URL-to-Markdown, email MX/DMARC validation, domain RDAP, weather/earthquakes, FDA recalls, and cross-border HS tariffs.</p>
-      <div class="grid">
-        <div class="card"><h3>1. Universal Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp</code><p class="muted">Live Streamable HTTP endpoint covering flagship web, finance, security &amp; trade tools.</p></div>
-        <div class="card"><h3>2. Finance &amp; SEC EDGAR Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp/finance</code><p class="muted">SEC EDGAR 10-K/10-Q/XBRL, ECB FX, IBAN Mod-97, VAT &amp; multi-exchange crypto arbitrage.</p></div>
-        <div class="card"><h3>3. Web, SEO &amp; Security Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp/web-security</code><p class="muted">URL-to-Markdown, PII redactor, email MX/DMARC, RDAP WHOIS, SEO/AI-bot audit &amp; OSV CVE scan.</p></div>
-        <div class="card"><h3>4. Weather, Quakes, Jobs, Holidays &amp; FDA MCP</h3><code>https://kai6iu-mcp-weather-geo.pages.dev/mcp</code><p class="muted">11 live tools: 14-day weather/AQI, USGS earthquakes, NASA hazards, remote jobs, 115-country holidays, postal geo, OpenFDA recalls, DOI &amp; ISBN.</p></div>
-        <div class="card"><h3>5. Cross-Border HS Tariff, VAT &amp; AI Status MCP</h3><code>https://kai6iu-mcp-trade-status.pages.dev/mcp</code><p class="muted">2026–2027 US Section 301 / EU IOSS / UK / JP customs duties, 21-vendor AI/Cloud live outage monitor, global VAT, E.164 phone &amp; ECB FX.</p></div>
-        <div class="card"><h3>6. URL-to-Markdown RAG, Tech Stack &amp; SEO MCP</h3><code>https://kai6iu-mcp-markdown-seo.pages.dev/mcp</code><p class="muted">Clean LLM Markdown, website OpenGraph/tech stack/llms.txt extractor &amp; GPTBot/ClaudeBot SEO audit.</p></div>
-        <div class="card"><h3>7. Email MX/DMARC, RDAP, IP ASN, OSV CVE &amp; PII MCP</h3><code>https://kai6iu-mcp-security-dns.pages.dev/mcp</code><p class="muted">Disposable email &amp; live DNS MX/DMARC, IANA RDAP WHOIS, RIPE IP/ASN, Google OSV CVE &amp; LLM PII redaction.</p></div>
-        <div class="card"><h3>8. RSS/Podcast, DOI/ISBN &amp; US OpenFDA Recalls MCP</h3><code>https://kai6iu-mcp-research-feeds.pages.dev/mcp</code><p class="muted">RSS/Atom/Podcast JSON, CrossRef DOI citations, Open Library ISBN books &amp; barcode nutrition + OpenFDA recalls.</p></div>
-      </div>
-      <h2>One-Command Claude Code / CLI Setup (Official MCP Registry: <code>io.github.Kai6Iu/*</code>)</h2>
-      <div class="box"><pre>claude mcp add --transport http kai6iu-apis https://kai6iu-api-directory.pages.dev/mcp
-claude mcp add --transport http kai6iu-finance https://kai6iu-api-directory.pages.dev/mcp/finance
-claude mcp add --transport http kai6iu-web-sec https://kai6iu-api-directory.pages.dev/mcp/web-security
-claude mcp add --transport http kai6iu-weather-geo https://kai6iu-mcp-weather-geo.pages.dev/mcp
-claude mcp add --transport http kai6iu-trade-status https://kai6iu-mcp-trade-status.pages.dev/mcp
-claude mcp add --transport http kai6iu-markdown-seo https://kai6iu-mcp-markdown-seo.pages.dev/mcp
-claude mcp add --transport http kai6iu-security-dns https://kai6iu-mcp-security-dns.pages.dev/mcp
-claude mcp add --transport http kai6iu-research-feeds https://kai6iu-mcp-research-feeds.pages.dev/mcp</pre>
-      <div class="cta-row" style="margin:12px 0 0"><a class="btn btn-primary" href="https://registry.modelcontextprotocol.io/v0/servers?search=Kai6Iu" target="_blank">Verify All 8 Live in Official MCP Registry ↗</a></div></div>
-      <h2>Local 26-Tool STDIO MCP Config (Claude Desktop / Cursor)</h2>
-      <div class="box"><pre>{
-  &quot;mcpServers&quot;: {
-    &quot;kai6iu-universal-apis&quot;: {
-      &quot;command&quot;: &quot;npx&quot;,
-      &quot;args&quot;: [
-        &quot;-y&quot;,
-        &quot;github:Kai6Iu/auto-b2b-api-factory#main&quot;
-      ],
-      &quot;env&quot;: {
-        &quot;RAPIDAPI_KEY&quot;: &quot;YOUR_RAPIDAPI_KEY&quot;
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/03_email.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/email-domain-cve-security-mcp</div><div class="m">5 tools · 8 free/day + X-RapidAPI-Key</div></div></div>
+  <p>Email MX/SPF/DMARC, RDAP WHOIS, Google OSV CVEs, IP ASN, LLM PII redactor</p>
+  <code class="ep">https://kai6iu-mcp-security-dns.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc" target="_blank" rel="noopener">PRO $3.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/email-domain-cve-security-mcp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn2" href="https://kai6iu-mcp-security-dns.pages.dev/.well-known/mcp/server-card.json" target="_blank" rel="noopener">server-card</a>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/16_rss.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/rss-podcast-books-scholar-mcp</div><div class="m">5 tools · 8 free/day + X-RapidAPI-Key</div></div></div>
+  <p>RSS/Podcast XML, CrossRef DOI, Open Library ISBN, Barcode nutrition, OpenFDA recalls</p>
+  <code class="ep">https://kai6iu-mcp-research-feeds.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api" target="_blank" rel="noopener">PRO $2.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/rss-podcast-books-scholar-mcp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn2" href="https://kai6iu-mcp-research-feeds.pages.dev/.well-known/mcp/server-card.json" target="_blank" rel="noopener">server-card</a>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/01_tariff.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/cross-border-tariff-status-mcp</div><div class="m">6 tools · 8 free/day + X-RapidAPI-Key</div></div></div>
+  <p>2026–2027 HS landed cost tariff, 21 AI/Cloud vendor SLA status, VAT, E.164 phone, ECB FX, Tax ID</p>
+  <code class="ep">https://kai6iu-mcp-trade-status.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api" target="_blank" rel="noopener">PRO $4.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/cross-border-tariff-status-mcp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn2" href="https://kai6iu-mcp-trade-status.pages.dev/.well-known/mcp/server-card.json" target="_blank" rel="noopener">server-card</a>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/15_weather.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/weather-jobs-holidays-geo-mcp</div><div class="m">11 tools · 8 free/day + X-RapidAPI-Key</div></div></div>
+  <p>Weather/AQI, USGS earthquakes, NASA hazards, remote jobs, holidays, ZIP, nutrition, FDA, DOI, ISBN</p>
+  <code class="ep">https://kai6iu-mcp-weather-geo.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index" target="_blank" rel="noopener">PRO $2.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/weather-jobs-holidays-geo-mcp" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn2" href="https://kai6iu-mcp-weather-geo.pages.dev/.well-known/mcp/server-card.json" target="_blank" rel="noopener">server-card</a>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/02_status.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/auto-b2b-api-factory</div><div class="m">5 tools · Open discovery</div></div></div>
+  <p>All-20 API catalog, SEC EDGAR XBRL, Crypto spread, Email MX, SEO audit</p>
+  <code class="ep">https://kai6iu-api-directory.pages.dev/mcp</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse" target="_blank" rel="noopener">PRO $4.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/auto-b2b-api-factory" target="_blank" rel="noopener">GitHub</a>
+    
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/12_sec.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/sec-edgar-crypto-finance-mcp</div><div class="m">Finance pack · Open discovery</div></div></div>
+  <p>US SEC EDGAR filings/XBRL, Kraken/Coinbase crypto spreads, ECB FX, IBAN & Tax ID</p>
+  <code class="ep">https://kai6iu-api-directory.pages.dev/mcp/finance</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials" target="_blank" rel="noopener">PRO $4.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/sec-edgar-crypto-finance-mcp" target="_blank" rel="noopener">GitHub</a>
+    
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-h"><img src="https://kai6iu.github.io/icons/09_seo.png" width="40" height="40" alt="" loading="lazy"><div><div class="t">io.github.Kai6Iu/ai-agent-web-seo-security-mcp</div><div class="m">Web/Sec pack · Open discovery</div></div></div>
+  <p>URL-to-Markdown, Tech Stack, SEO/AI-Bot, WHOIS RDAP, Package CVEs & IP ASN</p>
+  <code class="ep">https://kai6iu-api-directory.pages.dev/mcp/web-security</code>
+  <div class="actions">
+    <a class="btn" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/on-page-seo-audit-sitemap-xml-parser-ai-bot-checker" target="_blank" rel="noopener">PRO $3.99/mo</a>
+    <a class="btn2" href="https://github.com/Kai6Iu/ai-agent-web-seo-security-mcp" target="_blank" rel="noopener">GitHub</a>
+    
+  </div>
+</div></div>
+<h2>Connect in 10 Seconds (Claude / Cursor / VS Code / Windsurf)</h2>
+<pre>{
+  "mcpServers": {
+    "kai6iu-markdown-seo": {
+      "url": "https://kai6iu-mcp-markdown-seo.pages.dev/mcp",
+      "headers": {
+        "X-RapidAPI-Key": "YOUR_RAPIDAPI_KEY_FOR_UNLIMITED"
       }
     }
   }
 }</pre>
-      <div class="cta-row" style="margin:14px 0 0">
-        <a class="btn btn-primary" href="https://github.com/Kai6Iu/auto-b2b-api-factory" target="_blank">View 26-Tool MCP Repo on GitHub ↗</a>
-        <a class="btn btn-ghost" href="https://kai6iu-api-directory.pages.dev/.well-known/ai-catalog.json" target="_blank">View ai-catalog.json ↗</a>
-      </div></div>
-    
-<footer>
-  <div>Kai6Iu Edge API Factory · 20 Production RapidAPI Micro-APIs · 3 Remote MCP Endpoints · 5 Apify Store Actors</div>
-  <div><a href="https://kai6iu.github.io/llms.txt">llms.txt</a> · <a href="https://kai6iu.github.io/sitemap.xml">sitemap.xml</a> · <a href="https://kai6iu-api-directory.pages.dev/">API Directory</a></div>
-</footer>
+<p class="lead">Omit the <code>headers</code> block for instant free-demo testing (8 calls/day shared across the 5 standalone vertical servers). Official registry query: <a href="https://registry.modelcontextprotocol.io/v0/servers?search=Kai6Iu&amp;limit=50" target="_blank" rel="noopener">registry.modelcontextprotocol.io/v0/servers?search=Kai6Iu</a> · <a href="/llms.txt">llms.txt</a></p>
 </main>
+<footer>Kai6Iu Edge API &amp; MCP Hub · 20 Live APIs · 8 Official Remote MCP Servers · Powered by Cloudflare Global Edge &amp; RapidAPI Hub</footer>
 </body>
 </html>
