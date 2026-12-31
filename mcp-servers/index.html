@@ -72,7 +72,16 @@ footer{border-top:1px solid var(--border);margin-top:48px;padding-top:22px;color
         <div class="card"><h3>1. Universal Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp</code><p class="muted">Live Streamable HTTP endpoint covering flagship web, finance, security &amp; trade tools.</p></div>
         <div class="card"><h3>2. Finance &amp; SEC EDGAR Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp/finance</code><p class="muted">SEC EDGAR 10-K/10-Q/XBRL, ECB FX, IBAN Mod-97, VAT &amp; multi-exchange crypto arbitrage.</p></div>
         <div class="card"><h3>3. Web, SEO &amp; Security Remote MCP</h3><code>https://kai6iu-api-directory.pages.dev/mcp/web-security</code><p class="muted">URL-to-Markdown, PII redactor, email MX/DMARC, RDAP WHOIS, SEO/AI-bot audit &amp; OSV CVE scan.</p></div>
+        <div class="card"><h3>4. Weather, Quakes, Jobs, Holidays &amp; FDA MCP</h3><code>https://kai6iu-mcp-weather-geo.pages.dev/mcp</code><p class="muted">11 live tools: 14-day weather/AQI, USGS earthquakes, NASA hazards, remote jobs, 115-country holidays, postal geo, OpenFDA recalls, DOI &amp; ISBN.</p></div>
+        <div class="card"><h3>5. Cross-Border HS Tariff, VAT &amp; AI Status MCP</h3><code>https://kai6iu-mcp-trade-status.pages.dev/mcp</code><p class="muted">2026–2027 US Section 301 / EU IOSS / UK / JP customs duties, 21-vendor AI/Cloud live outage monitor, global VAT, E.164 phone &amp; ECB FX.</p></div>
       </div>
+      <h2>One-Command Claude Code / CLI Setup (Official MCP Registry: <code>io.github.Kai6Iu/*</code>)</h2>
+      <div class="box"><pre>claude mcp add --transport http kai6iu-apis https://kai6iu-api-directory.pages.dev/mcp
+claude mcp add --transport http kai6iu-finance https://kai6iu-api-directory.pages.dev/mcp/finance
+claude mcp add --transport http kai6iu-web-sec https://kai6iu-api-directory.pages.dev/mcp/web-security
+claude mcp add --transport http kai6iu-weather-geo https://kai6iu-mcp-weather-geo.pages.dev/mcp
+claude mcp add --transport http kai6iu-trade-status https://kai6iu-mcp-trade-status.pages.dev/mcp</pre>
+      <div class="cta-row" style="margin:12px 0 0"><a class="btn btn-primary" href="https://registry.modelcontextprotocol.io/v0/servers?search=Kai6Iu" target="_blank">Verify All 5 Live in Official MCP Registry ↗</a></div></div>
       <h2>Local 26-Tool STDIO MCP Config (Claude Desktop / Cursor)</h2>
       <div class="box"><pre>{
   &quot;mcpServers&quot;: {
