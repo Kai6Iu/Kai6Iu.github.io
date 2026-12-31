@@ -1,15 +1,29 @@
 # Kai6Iu Edge API & MCP Hub (https://kai6iu.github.io)
-> 20 production B2B & AI Agent REST APIs ($2.99-$4.99/mo PRO on RapidAPI Hub), 3 live Remote Streamable HTTP MCP servers, 20 free interactive web tools, and 5 public Apify Store Actors.
+> 20 production B2B & AI Agent REST APIs ($2.99-$4.99/mo PRO on RapidAPI Hub), 8 official MCP Registry active Remote Streamable HTTP MCP servers (with 512x512 icons, 8 free live trial calls/day per IP, and unlimited calls via X-RapidAPI-Key), Dify & Custom GPT Actions one-click OpenAPI 3.1 packs, 20 free interactive web tools, and 5 public Apify Store Actors.
 
 ## Key Hub Pages
 - Home & All 20 APIs: https://kai6iu.github.io/
+- All 8 Official Remote MCP Servers (Free Trial + X-RapidAPI-Key PRO): https://kai6iu.github.io/mcp-servers/
+- Dify.ai Tools (EN/JA One-Click Import): https://kai6iu.github.io/dify-tools/
+- ChatGPT Custom GPT Actions (OpenAPI 3.1): https://kai6iu.github.io/gpt-actions/
 - 2026 API Pricing Comparison: https://kai6iu.github.io/pricing-comparison/
-- Live Remote & Local MCP Servers: https://kai6iu.github.io/mcp-servers/
+- 10 Practical Web Apps: https://kai6iu-pro-apps.pages.dev/
+- 12 Japanese Native Web Tools: https://kai6iu-jp-tools.pages.dev/
 - 20 Free Interactive Web Tools: https://kai6iu-dev-tools.pages.dev/
 - Multilingual API Guides: https://kai6iu-api-guides.pages.dev/
 - API Directory & ai-catalog.json: https://kai6iu-api-directory.pages.dev/.well-known/ai-catalog.json
 
-## Flagship APIs
+## 8 Official Model Context Protocol Registry Servers (status=active)
+1. io.github.Kai6Iu/auto-b2b-api-factory — https://kai6iu-api-directory.pages.dev/mcp (20-API catalog, SEC EDGAR, Crypto, Email, SEO)
+2. io.github.Kai6Iu/sec-edgar-crypto-finance-mcp — https://kai6iu-api-directory.pages.dev/mcp/finance (SEC EDGAR XBRL, Crypto arbitrage, ECB FX, Tax ID)
+3. io.github.Kai6Iu/ai-agent-web-seo-security-mcp — https://kai6iu-api-directory.pages.dev/mcp/web-security (URL-to-Markdown, SEO/AI-bot, WHOIS, CVE, IP ASN)
+4. io.github.Kai6Iu/url-to-markdown-rag-mcp — https://kai6iu-mcp-markdown-seo.pages.dev/mcp (8/day free + X-RapidAPI-Key PRO | server-card: https://kai6iu-mcp-markdown-seo.pages.dev/.well-known/mcp/server-card.json)
+5. io.github.Kai6Iu/email-domain-cve-security-mcp — https://kai6iu-mcp-security-dns.pages.dev/mcp (8/day free + X-RapidAPI-Key PRO | server-card: https://kai6iu-mcp-security-dns.pages.dev/.well-known/mcp/server-card.json)
+6. io.github.Kai6Iu/rss-podcast-books-scholar-mcp — https://kai6iu-mcp-research-feeds.pages.dev/mcp (8/day free + X-RapidAPI-Key PRO | server-card: https://kai6iu-mcp-research-feeds.pages.dev/.well-known/mcp/server-card.json)
+7. io.github.Kai6Iu/cross-border-tariff-status-mcp — https://kai6iu-mcp-trade-status.pages.dev/mcp (8/day free + X-RapidAPI-Key PRO | server-card: https://kai6iu-mcp-trade-status.pages.dev/.well-known/mcp/server-card.json)
+8. io.github.Kai6Iu/weather-jobs-holidays-geo-mcp — https://kai6iu-mcp-weather-geo.pages.dev/mcp (8/day free + X-RapidAPI-Key PRO | server-card: https://kai6iu-mcp-weather-geo.pages.dev/.well-known/mcp/server-card.json)
+
+## Flagship RapidAPI PRO Subscriptions ($2.99-$4.99/mo)
 - Global Landed Cost & HS Tariff API ($4.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api | Demo: https://kai6iu.github.io/tariff-api/
 - AI & Cloud Vendor Live Status & SLA Pulse API ($4.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse | Demo: https://kai6iu.github.io/ai-status-api/
 - Email Validator, Disposable & Live MX/SPF/DMARC API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc | Demo: https://kai6iu.github.io/email-validation-api/
