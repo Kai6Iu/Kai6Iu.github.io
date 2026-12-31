@@ -1,0 +1,173 @@
+# Kai6Iu Edge API & MCP Hub (https://kai6iu.github.io)
+> 20 production B2B & AI Agent REST APIs ($2.99-$4.99/mo PRO on RapidAPI Hub), 3 live Remote Streamable HTTP MCP servers, 20 free interactive web tools, and 5 public Apify Store Actors.
+
+## Key Hub Pages
+- Home & All 20 APIs: https://kai6iu.github.io/
+- 2026 API Pricing Comparison: https://kai6iu.github.io/pricing-comparison/
+- Live Remote & Local MCP Servers: https://kai6iu.github.io/mcp-servers/
+- 20 Free Interactive Web Tools: https://kai6iu-dev-tools.pages.dev/
+- Multilingual API Guides: https://kai6iu-api-guides.pages.dev/
+- API Directory & ai-catalog.json: https://kai6iu-api-directory.pages.dev/.well-known/ai-catalog.json
+
+## Flagship APIs
+- Global Landed Cost & HS Tariff API ($4.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api | Demo: https://kai6iu.github.io/tariff-api/
+- AI & Cloud Vendor Live Status & SLA Pulse API ($4.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse | Demo: https://kai6iu.github.io/ai-status-api/
+- Email Validator, Disposable & Live MX/SPF/DMARC API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc | Demo: https://kai6iu.github.io/email-validation-api/
+- Website Metadata, OpenGraph, Tech Stack & llms.txt API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/website-metadata-opengraph-tech-stack-llms-txt
+- Live ECB Currency Converter, IBAN & Tax ID Validator API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator | Demo: https://kai6iu.github.io/vat-iban-fx-api/
+- URL to Clean Markdown & AI Article Extractor API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api | Demo: https://kai6iu.github.io/url-to-markdown-api/
+- Domain WHOIS/RDAP, Live DNS & Email Security Audit API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/domain-whois-rdap-live-dns-email-security-audit
+- Global Public Holidays & Business Days Calculator API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator | Demo: https://kai6iu.github.io/holidays-business-days-api/
+- On-Page SEO Audit, Sitemap & AI Bot Checker API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/on-page-seo-audit-sitemap-xml-parser-ai-bot-checker | Demo: https://kai6iu.github.io/seo-ai-bot-api/
+- Open-Source Package CVE Vulnerability & License Audit API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/open-source-package-cve-vulnerability-license-eol
+- Live IP Geolocation, ASN, Abuse & AI Bot User-Agent API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ip-geolocation-asn-abuse-ai-bot-user-agent
+- US SEC EDGAR Company Filings, CIK & XBRL Financials API ($4.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials | Demo: https://kai6iu.github.io/sec-edgar-api/
+- Real-Time Crypto Ticker, Arbitrage Spread & OHLC API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/real-time-crypto-ticker-arbitrage-spread-ohlc | Demo: https://kai6iu.github.io/crypto-arbitrage-api/
+- Global Remote Tech Jobs Aggregator & Search API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-remote-tech-jobs-aggregator-search-api
+- Global Weather, AQI, USGS Earthquakes & NASA Hazards API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index | Demo: https://kai6iu.github.io/weather-earthquakes-hazards-api/
+- Universal RSS, Atom & Podcast Feed to Clean JSON API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api
+- Global Postal/ZIP Code, City Geocoding & Distance API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-postal-zip-code-city-geocoding-distance-api
+- Global Barcode/UPC Nutrition & US OpenFDA Recalls API ($3.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api | Demo: https://kai6iu.github.io/fda-barcode-nutrition-api/
+- Academic Papers, DOI Citations, arXiv & Open Library ISBN API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api
+- LLM PII Redactor, Secret Scanner, E.164 Phone & VAT API ($2.99/mo PRO): https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api | Demo: https://kai6iu.github.io/llm-pii-redaction-api/
+
+## Live RapidAPI Endpoints & Hosts
+### 1. Global Landed Cost & HS Tariff API
+- Host: global-landed-cost-hs-tariff-api.p.rapidapi.com
+- Sample Path: GET /v1/calculate?hsCode=8518.21&origin=CN&destination=US&quantity=100&fobUnitUsd=14.5&retailUnitUsd=39
+- PRO Price: $4.99/mo (Replaces Avalara / Zonos ($250–$500/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api
+- Description: 2026–2027 US Section 301/321, EU IOSS, UK £135, Canada CUSMA, AU & JP customs duties, import VAT/GST, live ECB FX & DDP vs DDU margin.
+
+### 2. AI & Cloud Vendor Live Status & SLA Pulse API
+- Host: ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com
+- Sample Path: GET /v1/status?vendors=openai,anthropic,github,cloudflare&sla=false
+- PRO Price: $4.99/mo (Replaces StatusGator / BetterStack ($49–$99/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse
+- Description: Real-time incidents, LLM fallback triggers & 30-day SLA uptime across 21 major AI & Cloud vendors (OpenAI, Anthropic, Stripe, AWS, GitHub, Cloudflare).
+
+### 3. Email Validator, Disposable & Live MX/SPF/DMARC API
+- Host: email-validator-disposable-live-mx-spf-dmarc.p.rapidapi.com
+- Sample Path: GET /v1/verify?email=hello@github.com
+- PRO Price: $3.99/mo (Replaces ZeroBounce / Hunter ($39–$99/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc
+- Description: RFC syntax, typo suggestions, 120+ burner/disposable domains, role/free flags & live Cloudflare DoH MX/SPF/DMARC deliverability scoring (0–100).
+
+### 4. Website Metadata, OpenGraph, Tech Stack & llms.txt API
+- Host: website-metadata-opengraph-tech-stack-llms-txt.p.rapidapi.com
+- Sample Path: GET /v1/extract?url=https://github.com
+- PRO Price: $3.99/mo (Replaces BuiltWith / Wappalyzer ($250–$295/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/website-metadata-opengraph-tech-stack-llms-txt
+- Description: Extract OpenGraph, Twitter Cards, favicon, JSON-LD, social links, detected tech stack (Next.js, Stripe, Shopify, Cloudflare) & llms.txt in one call.
+
+### 5. Live ECB Currency Converter, IBAN & Tax ID Validator API
+- Host: live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com
+- Sample Path: GET /v1/convert?from=USD&to=JPY&amount=100
+- PRO Price: $3.99/mo (Replaces Fixer / OpenIBAN ($29–$79/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator
+- Description: Live & historical European Central Bank FX rates (30+ currencies), ISO 13616 IBAN MOD-97 checksum across 70+ countries, and EU/UK/JP/US tax ID checks.
+
+### 6. URL to Clean Markdown & AI Article Extractor API
+- Host: url-to-clean-markdown-ai-article-extractor-api.p.rapidapi.com
+- Sample Path: GET /v1/extract?url=https://example.com
+- PRO Price: $2.99/mo (Replaces Firecrawl / Jina Reader ($19–$83/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api
+- Description: Convert any web page into clean, token-counted Markdown with headings, links & boilerplate stripping for LLM RAG pipelines, n8n & AI agents.
+
+### 7. Domain WHOIS/RDAP, Live DNS & Email Security Audit API
+- Host: domain-whois-rdap-live-dns-email-security-audit.p.rapidapi.com
+- Sample Path: GET /v1/lookup?domain=github.com
+- PRO Price: $2.99/mo (Replaces WhoisXML / SecurityTrails ($49–$99/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/domain-whois-rdap-live-dns-email-security-audit
+- Description: Live IANA RDAP WHOIS (registrar, age, expiry countdown), Cloudflare DoH DNS records & A–F email security audit (SPF/DMARC/CAA).
+
+### 8. Global Public Holidays & Business Days Calculator API
+- Host: global-public-holidays-business-days-calculator.p.rapidapi.com
+- Sample Path: GET /v1/holidays?country=US&year=2026
+- PRO Price: $2.99/mo (Replaces Calendarific / Abstract ($29–$49/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator
+- Description: Official 2026–2027 national public holidays across 115+ countries plus exact business-day arithmetic for banking SLAs, payroll & logistics.
+
+### 9. On-Page SEO Audit, Sitemap & AI Bot Checker API
+- Host: on-page-seo-audit-sitemap-xml-parser-ai-bot-checker.p.rapidapi.com
+- Sample Path: GET /v1/audit?url=https://example.com
+- PRO Price: $3.99/mo (Replaces DataForSEO / Ahrefs API ($50–$250/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/on-page-seo-audit-sitemap-xml-parser-ai-bot-checker
+- Description: 0–100 on-page SEO score, meta/heading/image alt audit, security headers, sitemap.xml parser & robots.txt GPTBot/ClaudeBot/PerplexityBot checker.
+
+### 10. Open-Source Package CVE Vulnerability & License Audit API
+- Host: open-source-package-cve-vulnerability-license-eol.p.rapidapi.com
+- Sample Path: GET /v1/audit?ecosystem=npm&name=lodash&version=4.17.20
+- PRO Price: $3.99/mo (Replaces Snyk API / Socket ($98+/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/open-source-package-cve-vulnerability-license-eol
+- Description: Live Google OSV CVE vulnerability scanning, CVSS severity, latest version & SPDX license audit across npm, PyPI, Cargo, Go & Maven.
+
+### 11. Live IP Geolocation, ASN, Abuse & AI Bot User-Agent API
+- Host: live-ip-geolocation-asn-abuse-ai-bot-user-agent.p.rapidapi.com
+- Sample Path: GET /v1/ip?ip=1.1.1.1
+- PRO Price: $2.99/mo (Replaces IPinfo / MaxMind ($49–$249/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ip-geolocation-asn-abuse-ai-bot-user-agent
+- Description: Live RIPE NCC IP geolocation, ASN, BGP prefix, cloud/datacenter detection, abuse contacts & AI crawler User-Agent classifier.
+
+### 12. US SEC EDGAR Company Filings, CIK & XBRL Financials API
+- Host: us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com
+- Sample Path: GET /v1/financials?ticker=AAPL
+- PRO Price: $4.99/mo (Replaces SEC-API.io / Polygon ($55–$199/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials
+- Description: Official US SEC EDGAR 10-K/10-Q/8-K filings, CIK lookup, and structured XBRL Revenue, Net Income, EPS, Assets & Cash for every US public company.
+
+### 13. Real-Time Crypto Ticker, Arbitrage Spread & OHLC API
+- Host: real-time-crypto-ticker-arbitrage-spread-ohlc.p.rapidapi.com
+- Sample Path: GET /v1/ticker?symbol=BTC&quote=USD
+- PRO Price: $3.99/mo (Replaces CoinAPI / CoinMarketCap ($79–$299/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/real-time-crypto-ticker-arbitrage-spread-ohlc
+- Description: Live multi-exchange spot prices (Kraken, Coinbase, Bitstamp), consensus pricing, and exact cross-exchange gross arbitrage spreads in USD & bps.
+
+### 14. Global Remote Tech Jobs Aggregator & Search API
+- Host: global-remote-tech-jobs-aggregator-search-api.p.rapidapi.com
+- Sample Path: GET /v1/search?q=engineer&limit=5
+- PRO Price: $3.99/mo (Replaces TheirStack / Adzuna ($59+/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-remote-tech-jobs-aggregator-search-api
+- Description: Live deduplicated remote engineering, AI, DevOps, product & design jobs aggregated in real time from Remotive and Jobicy with salary & apply links.
+
+### 15. Global Weather, AQI, USGS Earthquakes & NASA Hazards API
+- Host: global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com
+- Sample Path: GET /v1/forecast?city=Tokyo&days=3
+- PRO Price: $2.99/mo (Replaces OpenWeather / Tomorrow.io ($40–$180/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index
+- Description: 14-day city weather, US/EU Air Quality Index (AQI), PM2.5, UV index, PLUS merged live USGS global earthquakes (/v1/earthquakes) & NASA EONET wildfires (/v1/hazards).
+
+### 16. Universal RSS, Atom & Podcast Feed to Clean JSON API
+- Host: universal-rss-atom-podcast-feed-to-clean-json-api.p.rapidapi.com
+- Sample Path: GET /v1/parse?url=https://hnrss.org/frontpage&limit=5
+- PRO Price: $2.99/mo (Replaces RSS2JSON / Feedbin ($15–$49/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api
+- Description: Parse any RSS 2.0, Atom or Podcast XML feed into clean structured JSON with audio enclosures, author metadata & ISO timestamps.
+
+### 17. Global Postal/ZIP Code, City Geocoding & Distance API
+- Host: global-postal-zip-code-city-geocoding-distance-api.p.rapidapi.com
+- Sample Path: GET /v1/postal?country=US&code=10001
+- PRO Price: $2.99/mo (Replaces Google Geocoding / Smarty ($30–$100/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-postal-zip-code-city-geocoding-distance-api
+- Description: Lookup city, state/region, lat/lon across 60+ countries by postal/ZIP code and compute Haversine shipping distances in km and miles.
+
+### 18. Global Barcode/UPC Nutrition & US OpenFDA Recalls API
+- Host: global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com
+- Sample Path: GET /v1/lookup?code=3017620422003
+- PRO Price: $3.99/mo (Replaces Barcode Lookup / Edamam ($49–$99/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api
+- Description: EAN-13/UPC-A/GTIN-14 check-digit validation, Open Food Facts nutrition/allergens/Nutri-Score, PLUS merged US OpenFDA food/drug recalls (/v1/fda-recalls) & drug labels (/v1/fda-drug).
+
+### 19. Academic Papers, DOI Citations, arXiv & Open Library ISBN API
+- Host: academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com
+- Sample Path: GET /v1/doi?doi=10.1038/nature12373
+- PRO Price: $2.99/mo (Replaces Dimensions / Custom Scrapers ($99+/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api
+- Description: CrossRef DOI metadata, citation counts, auto-formatted APA citations, arXiv paper search, PLUS merged Open Library ISBN & book search (/v1/isbn, /v1/books).
+
+### 20. LLM PII Redactor, Secret Scanner, E.164 Phone & VAT API
+- Host: llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com
+- Sample Path: GET /v1/redact?text=Contact%20alice@acme.com
+- PRO Price: $2.99/mo (Replaces Lakera / Private AI ($99–$300/mo))
+- RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api
+- Description: Sub-20ms PII & API-key redaction (emails, SSNs, Luhn cards, JWTs, OpenAI/AWS/Stripe keys) before LLM prompts, PLUS merged 49-country E.164 phone (/v1/phone) & 2026–2027 VAT calculator (/v1/vat).

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Landed Cost &amp; HS Tariff API — $4.99/mo PRO | Live Demo &amp; Docs</title>
+<meta name="description" content="2026–2027 US Section 301/321, EU IOSS, UK £135, Canada CUSMA, AU &amp; JP customs duties, import VAT/GST, live ECB FX &amp; DDP vs DDU margin. Flat $4.99/mo PRO on RapidAPI Hub (replaces Avalara / Zonos ($250–$500/mo)). Test live JSON response with zero signup.">
+<link rel="canonical" href="https://kai6iu.github.io/tariff-api/">
+<meta property="og:title" content="Global Landed Cost &amp; HS Tariff API — $4.99/mo PRO | Live Demo &amp; Docs">
+<meta property="og:description" content="2026–2027 US Section 301/321, EU IOSS, UK £135, Canada CUSMA, AU &amp; JP customs duties, import VAT/GST, live ECB FX &amp; DDP vs DDU margin. Flat $4.99/mo PRO on RapidAPI Hub (replaces Avalara / Zonos ($250–$500/mo)). Test live JSON response with zero signup.">
+<meta property="og:url" content="https://kai6iu.github.io/tariff-api/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#090d16;--panel:#111827;--panel2:#0f172a;--border:#1e293b;--ink:#f8fafc;--muted:#94a3b8;--accent:#2dd4bf;--accent2:#38bdf8;--good:#4ade80;}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.nav{border-bottom:1px solid var(--border);background:rgba(9,13,22,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+.nav-in{max-width:1160px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.brand{font-weight:800;font-size:1.05rem;color:var(--ink);letter-spacing:-.02em}
+.nav-links{display:flex;flex-wrap:wrap;gap:14px;font-size:.88rem;color:var(--muted)}
+.nav-links a{color:var(--muted)}.nav-links a:hover{color:var(--ink)}
+.wrap{max-width:1160px;margin:0 auto;padding:34px 20px 72px}
+.pill{display:inline-block;padding:4px 11px;border-radius:999px;font:600 12px system-ui,sans-serif;background:rgba(45,212,191,.13);color:#5eead4;margin:0 8px 8px 0;border:1px solid rgba(45,212,191,.28)}
+h1{font-size:clamp(1.75rem,3.3vw,2.55rem);line-height:1.18;margin:10px 0 12px;letter-spacing:-.025em}
+h2{font-size:1.35rem;margin:30px 0 12px;letter-spacing:-.015em}
+.sub{color:var(--muted);max-width:820px;font-size:1.02rem;margin:0 0 22px}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;font:600 .9rem system-ui,sans-serif;cursor:pointer;border:1px solid var(--border);text-decoration:none}
+.btn-primary{background:var(--accent);color:#042f2e;border-color:var(--accent)}.btn-primary:hover{opacity:.92;text-decoration:none}
+.btn-ghost{background:var(--panel);color:var(--ink)}.btn-ghost:hover{border-color:var(--accent);text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card h3{margin:0;font-size:1.05rem;line-height:1.35}
+.meta-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.82rem}
+.price{background:rgba(74,222,128,.14);color:var(--good);padding:2px 9px;border-radius:999px;font-weight:700}
+.muted{color:var(--muted);font-size:.9rem;margin:0}
+code{background:#020617;color:#99f6e4;padding:2px 6px;border-radius:5px;font-size:.83rem;word-break:break-all}
+pre{margin:0;background:#020617;border:1px solid var(--border);border-radius:12px;padding:14px;font-size:12.5px;overflow:auto;max-height:360px;color:#e2e8f0;line-height:1.45}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden;font-size:.9rem}
+th,td{padding:11px 13px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{background:var(--panel2);color:#cbd5e1;font-weight:600}
+.search{width:100%;max-width:440px;padding:10px 14px;border-radius:10px;border:1px solid var(--border);background:var(--panel);color:var(--ink);font-size:.95rem;margin-bottom:18px}
+.box{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px;margin:18px 0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tab{padding:6px 12px;border-radius:8px;border:1px solid var(--border);background:#020617;color:var(--muted);cursor:pointer;font:600 12.5px system-ui,sans-serif}
+.tab.active{background:var(--accent);color:#042f2e;border-color:var(--accent)}
+footer{border-top:1px solid var(--border);margin-top:48px;padding-top:22px;color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Global Landed Cost & HS Tariff API","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"4.99","priceCurrency":"USD","url":"https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api"}},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does Global Landed Cost & HS Tariff API cost?","acceptedAnswer":{"@type":"Answer","text":"It starts with a free $0/month BASIC tier on RapidAPI Hub, and PRO unlocks production quota at $4.99/mo — saving 85%+ compared to Avalara / Zonos ($250–$500/mo)."}},{"@type":"Question","name":"Does this API work with Python, Node.js, n8n, and AI agents?","acceptedAnswer":{"@type":"Answer","text":"Yes. Standard HTTPS JSON responses with RapidAPI authentication, plus official zero-dependency Python/TypeScript SDKs, n8n templates, OpenAPI 3.1 specs, and MCP server support."}}]}]</script>
+</head>
+<body>
+<header class="nav"><div class="nav-in">
+  <a class="brand" href="https://kai6iu.github.io/">Kai6Iu Edge API &amp; MCP Hub</a>
+  <nav class="nav-links">
+    <a href="https://kai6iu.github.io/">All 20 APIs</a>
+    <a href="https://kai6iu.github.io/pricing-comparison/">Pricing vs Enterprise</a>
+    <a href="https://kai6iu.github.io/mcp-servers/">Remote MCP</a>
+    <a href="https://kai6iu-dev-tools.pages.dev/" target="_blank">20 Live Web Tools ↗</a>
+    <a href="https://kai6iu-api-guides.pages.dev/" target="_blank">8-Lang Guides ↗</a>
+    <a href="https://apify.com/lucid_ebbtide" target="_blank">Apify Store ↗</a>
+    <a href="https://github.com/Kai6Iu" target="_blank">GitHub ↗</a>
+  </nav>
+</div></header>
+<main class="wrap">
+
+        <div><span class="pill">Trade &amp; Commerce</span><span class="pill">$4.99/mo PRO on RapidAPI</span><span class="pill">Replaces Avalara / Zonos ($250–$500/mo)</span></div>
+        <h1>Global Landed Cost &amp; HS Tariff API</h1>
+        <p class="sub">2026–2027 US Section 301/321, EU IOSS, UK £135, Canada CUSMA, AU &amp; JP customs duties, import VAT/GST, live ECB FX &amp; DDP vs DDU margin.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api" target="_blank">Get Instant API Key on RapidAPI ($4.99/mo) ↗</a>
+          <a class="btn btn-ghost" href="https://kai6iu-dev-tools.pages.dev/" target="_blank">Open Interactive Web Tool ↗</a>
+          <a class="btn btn-ghost" href="https://kai6iu.github.io/">← All 20 APIs</a>
+        </div>
+        <div class="box">
+          <h2 style="margin-top:0">Live Zero-Signup JSON Test (Cloudflare Global Edge)</h2>
+          <p class="muted" style="margin-bottom:10px">Endpoint: <code>GET https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate?hsCode=8518.21&amp;origin=CN&amp;destination=US&amp;quantity=100&amp;fobUnitUsd=14.5&amp;retailUnitUsd=39</code></p>
+          <button class="btn btn-primary" id="runBtn" type="button">Run Live Request Now</button>
+          <pre id="out" style="margin-top:12px">Click "Run Live Request Now" to fetch live JSON directly from Cloudflare Edge...</pre>
+        </div>
+        <div class="box">
+          <h2 style="margin-top:0">Copy-Paste Production Code</h2>
+          <div class="tabs">
+            <button class="tab active" data-t="curl" type="button">cURL</button>
+            <button class="tab" data-t="py" type="button">Python</button>
+            <button class="tab" data-t="js" type="button">JavaScript / Node 18+</button>
+          </div>
+          <pre id="code-curl">curl -s &quot;https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate?hsCode=8518.21&amp;origin=CN&amp;destination=US&amp;quantity=100&amp;fobUnitUsd=14.5&amp;retailUnitUsd=39&quot; \
+  -H &quot;x-rapidapi-host: global-landed-cost-hs-tariff-api.p.rapidapi.com&quot; \
+  -H &quot;x-rapidapi-key: YOUR_RAPIDAPI_KEY&quot;</pre>
+          <pre id="code-py" style="display:none">import urllib.request, json
+req = urllib.request.Request(
+    &quot;https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate?hsCode=8518.21&amp;origin=CN&amp;destination=US&amp;quantity=100&amp;fobUnitUsd=14.5&amp;retailUnitUsd=39&quot;,
+    headers={&quot;x-rapidapi-host&quot;: &quot;global-landed-cost-hs-tariff-api.p.rapidapi.com&quot;, &quot;x-rapidapi-key&quot;: &quot;YOUR_RAPIDAPI_KEY&quot;}
+)
+print(json.loads(urllib.request.urlopen(req).read()))</pre>
+          <pre id="code-js" style="display:none">const res = await fetch(&quot;https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate?hsCode=8518.21&amp;origin=CN&amp;destination=US&amp;quantity=100&amp;fobUnitUsd=14.5&amp;retailUnitUsd=39&quot;, {
+  headers: {
+    &quot;x-rapidapi-host&quot;: &quot;global-landed-cost-hs-tariff-api.p.rapidapi.com&quot;,
+    &quot;x-rapidapi-key&quot;: process.env.RAPIDAPI_KEY
+  }
+});
+console.log(await res.json());</pre>
+        </div>
+        <script>
+          const DEMO = "https://kai6iu-api-portal.pages.dev/api/tariff/v1/calculate?hsCode=8518.21&origin=CN&destination=US&quantity=100&fobUnitUsd=14.5&retailUnitUsd=39";
+          document.getElementById("runBtn").onclick = async () => {
+            const out = document.getElementById("out");
+            out.textContent = "Fetching live JSON from Cloudflare Edge...";
+            const t0 = performance.now();
+            try {
+              const r = await fetch(DEMO);
+              const data = await r.json();
+              const ms = Math.round(performance.now() - t0);
+              out.textContent = "// HTTP " + r.status + " in " + ms + "ms\n" + JSON.stringify(data, null, 2);
+            } catch (e) { out.textContent = "Error: " + e.message; }
+          };
+          document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+            document.querySelectorAll(".tab").forEach(x => x.classList.remove("active"));
+            b.classList.add("active");
+            ["curl","py","js"].forEach(k => document.getElementById("code-" + k).style.display = b.dataset.t === k ? "block" : "none");
+          });
+        </script>
+      
+<footer>
+  <div>Kai6Iu Edge API Factory · 20 Production RapidAPI Micro-APIs · 3 Remote MCP Endpoints · 5 Apify Store Actors</div>
+  <div><a href="https://kai6iu.github.io/llms.txt">llms.txt</a> · <a href="https://kai6iu.github.io/sitemap.xml">sitemap.xml</a> · <a href="https://kai6iu-api-directory.pages.dev/">API Directory</a></div>
+</footer>
+</main>
+</body>
+</html>
