@@ -1,5 +1,5 @@
 # Kai6Iu Edge API & MCP Hub (https://kai6iu.github.io)
-> 20 production B2B & AI Agent REST APIs ($2.99-$4.99/mo PRO on RapidAPI Hub), 8 official MCP Registry active Remote Streamable HTTP MCP servers (with 512x512 icons, 8 free live trial calls/day per IP, and unlimited calls via X-RapidAPI-Key), Dify & Custom GPT Actions one-click OpenAPI 3.1 packs, 20 free interactive web tools, and 5 public Apify Store Actors.
+> 20 production B2B & AI Agent REST APIs ($2.99-$4.99/mo PRO on RapidAPI Hub), 8 official MCP Registry active Remote Streamable HTTP MCP servers (with 512x512 icons, 6 free live trial calls/day/server, and unlimited calls via X-RapidAPI-Key), Dify & Custom GPT Actions one-click OpenAPI 3.1 packs, 20 free interactive web tools, and 5 public Apify Store Actors.
 
 ## Key Hub Pages
 - Home & All 20 APIs: https://kai6iu.github.io/
